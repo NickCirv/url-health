@@ -1,0 +1,27 @@
+{
+  "name": "url-health",
+  "version": "1.0.0",
+  "description": "Bulk URL health checker. Status codes, redirects, response time, SSL expiry.",
+  "type": "module",
+  "bin": {
+    "url-health": "./index.js",
+    "urlh": "./index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "developer-tools",
+    "cli",
+    "nodejs",
+    "zero-dependencies",
+    "http",
+    "monitoring",
+    "ssl"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NickCirv/url-health"
+  }
+}
