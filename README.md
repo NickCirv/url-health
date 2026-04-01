@@ -1,3 +1,5 @@
+![Banner](banner.svg)
+
 # url-health
 > Bulk URL health checker. Status, redirects, response time, SSL expiry.
 
